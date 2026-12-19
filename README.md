@@ -24,7 +24,7 @@ Excellent
 Expected Results:
 | Score | Expected grade | Program output |
 |------:|:--------------:|----------------|
-| 95 | A | Grade: A, Passed, Excellent |
+| 100 | A | Grade: A, Passed, Excellent |
 | 91 | A | Grade: A, Passed, Excellent |
 | 85 | B | Grade: B, Passed, Good |
 | 78 | C | Grade: C, Passed, Satisfactory |
@@ -32,3 +32,4 @@ Expected Results:
 | 51 | D | Grade: D, Passed, Fair |
 | 50 | F | Grade: F, Not passed, Failure |
 | 30 | F | Grade: F, Not passed, Failure |
+| 0 | F | Grade: F, Not passed, Failure |
